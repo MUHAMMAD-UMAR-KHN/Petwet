@@ -1,0 +1,133 @@
+@font-face {
+    font-family: "Poppins";
+    src: url("./Poppins-Medium.ttf");
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins";
+}
+
+.bg1 {
+    height: 100vh;
+    width: 100%;
+    background-image: url("images/bg_1.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+
+}
+
+.navbar .logo img {
+    width: 40px;
+    color: rgb(219, 80, 103);
+}
+
+.logotext {
+    display: inline-block;
+    line-height: 15px;
+    margin-top: 10px;
+}
+
+.navbar .logo {
+    display: flex;
+    align-items: center;
+}
+
+.navitems {
+    margin-left: 35%;
+    display: flex;
+    align-items: center;
+}
+
+.btn:hover {
+    background-color: white;
+    color: pink;
+}
+
+#free-consultation {
+    padding: 5px;
+    background-color: rgb(250, 116, 138);
+    color: white;
+    font-size: 13px;
+}
+
+#free-consultation:hover {
+    color: black;
+    border-color: rgb(250, 116, 138);
+    background: none;
+}
+
+#btn1 {
+    background-color: rgb(250, 116, 138);
+    font-size: 13px;
+    padding: 15px;
+    position: relative;
+}
+
+#btn2 {
+    background-color: rgb(116, 197, 69);
+    font-size: 13px;
+    padding: 15px;
+    position: relative;
+}
+
+#btn1:hover {
+    background-color: none;
+    outline: rgb(250, 116, 138);
+    color: rgb(250, 116, 138);
+
+}
+
+#btn2:hover {
+    background-color: none;
+    outline: rgb(116, 197, 69);
+    color: rgb(116, 197, 69);
+}
+.cards{
+    padding: 15px;
+    background-color: white;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    position: relative;
+    bottom: 50px;
+    width: max-content;
+    margin: 15px;
+    box-shadow: 0px 5px 25px 4px rgb(219, 217, 217);
+}
+.cards:hover{
+    background-color: rgb(245, 82, 109);
+    color: white;
+}
+.cardstext{
+    color: rgb(172, 167, 167);
+}
+input{
+    padding: 10px;
+    color: rgb(165, 164, 164);
+    border: 1px solid rgb(187, 174, 174);
+    font-weight: 100;
+    outline: none;
+    margin: 10px;
+    border-radius: 5px;
+}
+select{
+  padding: 10px;
+    color: rgb(165, 164, 164);
+    border: 1px solid rgb(187, 174, 174);
+    font-weight: 100;
+    outline: none;  
+    border-radius: 5px; 
+}
+.formbutton{
+    color: wihte;
+    background-color: rgb(68, 212, 68);
+}
+.formbutton:hover {
+    color: black;
+    background-color: white;
+    border: 1px solid rgb(54, 177, 54);
+    border-radius: 5px;
+}
